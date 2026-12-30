@@ -1,6 +1,8 @@
-# Reparar Windows 11.bat
+# Reparar Windows 11 automático.bat
 
-Script **gratuito y libre** para reparar Windows 11 con un doble clic.
+Script **gratuito y libre** para **reparar Windows 11 automáticamente
+con un solo doble clic**, sin escribir comandos: ideal si Windows va
+lento, da errores o tiene archivos del sistema dañados.
 Ejecuta, uno detrás de otro y sin que tengas que escribir nada, los tres
 comandos de reparación que trae el propio Windows:
 
@@ -21,12 +23,12 @@ CHKDSK haga su trabajo al arrancar.
 
 ## Cómo usarlo
 
-1. Descarga el archivo `Reparar Windows 11.bat` de este repositorio
+1. Descarga el archivo `Reparar Windows 11 automático.bat` de este repositorio
    (ábrelo y pulsa el botón de descargar, o descarga el repositorio
    entero como ZIP desde el botón verde «Code»).
 2. **Guarda todo tu trabajo y cierra los programas**, porque al final el
    equipo se reinicia automáticamente.
-3. Haz doble clic en `Reparar Windows 11.bat`. Él solo pide permisos de
+3. Haz doble clic en `Reparar Windows 11 automático.bat`. Él solo pide permisos de
    administrador: acepta el aviso de Windows (UAC) y ya no tienes que
    tocar nada más.
 4. Espera a que acaben los tres pasos. DISM y SFC pueden tardar un buen
