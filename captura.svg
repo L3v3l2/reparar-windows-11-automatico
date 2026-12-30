@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860">
+<rect width="1200" height="860" fill="#0d1117"/>
+<rect x="60" y="50" width="1080" height="760" rx="14" fill="#0c0c0c" stroke="#30363d" stroke-width="2"/>
+<path d="M60 64 a14 14 0 0 1 14-14 h1052 a14 14 0 0 1 14 14 v34 H60 Z" fill="#1f242c"/>
+<circle cx="92" cy="74" r="8" fill="#ff5f57"/><circle cx="120" cy="74" r="8" fill="#febc2e"/><circle cx="148" cy="74" r="8" fill="#28c840"/>
+<text x="600" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#e6edf3" text-anchor="middle">Reparacion Automatica de Windows</text>
+<text x="100" y="140" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="165" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#ffffff" font-weight="bold" xml:space="preserve">[1/3] Ejecutando DISM...</text>
+<text x="100" y="190" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="240" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">Herramienta Administracion y mantenimiento</text>
+<text x="100" y="265" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">de imagenes de implementacion</text>
+<text x="100" y="290" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">Version: 10.0.26100.1150</text>
+<text x="100" y="340" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#7ee787" xml:space="preserve">[==========================100.0%==========================]</text>
+<text x="100" y="365" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">La operacion de restauracion se completo</text>
+<text x="100" y="390" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">correctamente.</text>
+<text x="100" y="440" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="465" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#ffffff" font-weight="bold" xml:space="preserve">[2/3] Ejecutando SFC...</text>
+<text x="100" y="490" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="540" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">Iniciando examen del sistema. Este proceso</text>
+<text x="100" y="565" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#c9d1d9" xml:space="preserve">tardara algun tiempo.</text>
+<text x="100" y="615" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#7ee787" xml:space="preserve">Comprobacion 100% completada.</text>
+<text x="100" y="665" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="690" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#ffffff" font-weight="bold" xml:space="preserve">[3/3] Programando CHKDSK en unidad C:</text>
+<text x="100" y="715" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#9ecbff" xml:space="preserve">==========================================</text>
+<text x="100" y="765" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#ffa657" xml:space="preserve">Proceso completado. Reiniciando el equipo...</text>
+</svg>
